@@ -63,3 +63,12 @@ git clone https://github.com/jinyorjin/babynaps.git
 cd babynaps
 npm install
 npm start
+
+## Azure Cloud Deployment
+
+- Deployed the React application to Azure Blob Storage.
+- Configured static website hosting and HTTPS access.
+- Retained Firebase Firestore as the database.
+
+Live Demo:
+https://babynapsjin.z26.web.core.windows.net/
